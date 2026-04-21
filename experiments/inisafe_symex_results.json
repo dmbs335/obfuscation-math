@@ -1,0 +1,198 @@
+{
+  "target": "INISAFECrossWebEXSvc.exe",
+  "method": "hybrid_trace_angr",
+  "elapsed_sec": 31.43935990333557,
+  "total_blocks": 6258,
+  "tau_blocks": 6244,
+  "visible_blocks": 14,
+  "trace_hit_blocks": 17,
+  "equivalence_classes": 1277,
+  "api_calls_observed": 13,
+  "apis_matched": 4,
+  "apis_unmatched": 32,
+  "apis_novel": 1,
+  "visible_blocks_detail": [
+    {
+      "addr": "0x6376c4",
+      "label": "api:GetProcAddress",
+      "trace_hit": false
+    },
+    {
+      "addr": "0x637f72",
+      "label": "api:GetModuleHandle",
+      "trace_hit": false
+    },
+    {
+      "addr": "0x63b0f5",
+      "label": "api:GetProcAddress",
+      "trace_hit": false
+    },
+    {
+      "addr": "0x6487f0",
+      "label": "nop_stub_call_2",
+      "trace_hit": false
+    },
+    {
+      "addr": "0x632582",
+      "label": "api:GetModuleHandle",
+      "trace_hit": false
+    },
+    {
+      "addr": "0x4c9770",
+      "label": "api:VirtualAlloc",
+      "trace_hit": true
+    },
+    {
+      "addr": "0x4ca62e",
+      "label": "api:VirtualAlloc",
+      "trace_hit": true
+    },
+    {
+      "addr": "0x62a4ba",
+      "label": "api:GetModuleHandle",
+      "trace_hit": true
+    },
+    {
+      "addr": "0x62a667",
+      "label": "api:GetModuleHandle",
+      "trace_hit": true
+    },
+    {
+      "addr": "0x62a937",
+      "label": "api:GetModuleHandle",
+      "trace_hit": true
+    },
+    {
+      "addr": "0x62ac03",
+      "label": "api:GetModuleHandle",
+      "trace_hit": true
+    },
+    {
+      "addr": "0x636ee7",
+      "label": "api:GetModuleHandle",
+      "trace_hit": true
+    },
+    {
+      "addr": "0x637659",
+      "label": "api:advapi32.dll:regopenkeya",
+      "trace_hit": true
+    },
+    {
+      "addr": "0x63769a",
+      "label": "api:advapi32.dll:regclosekey",
+      "trace_hit": true
+    }
+  ],
+  "anti_debug_addrs": [
+    "0x4c8870",
+    "0x4c8aa0",
+    "0x4c8bee",
+    "0x4c8dd2",
+    "0x4c96f0",
+    "0x4ca251",
+    "0x4cae6e",
+    "0x62a371",
+    "0x62af82",
+    "0x62b3ef",
+    "0x62b500",
+    "0x62b841",
+    "0x62b89b",
+    "0x62b8a1",
+    "0x62bab7",
+    "0x62c487",
+    "0x62c590",
+    "0x62c5f0",
+    "0x62c6c6",
+    "0x62c8d6",
+    "0x62c93e",
+    "0x62c9a6",
+    "0x62ca0e",
+    "0x62ca76",
+    "0x632521",
+    "0x63265f",
+    "0x6329c9",
+    "0x632c96",
+    "0x636212",
+    "0x6363c8",
+    "0x636589",
+    "0x6365c5",
+    "0x63682d",
+    "0x636941",
+    "0x63698c",
+    "0x636d1d",
+    "0x636e0e",
+    "0x636df2",
+    "0x636e2b",
+    "0x63716d",
+    "0x637303",
+    "0x6373a2",
+    "0x63780d",
+    "0x637857",
+    "0x63786e",
+    "0x637934",
+    "0x637bfe",
+    "0x636a23",
+    "0x637335",
+    "0x63ec7a",
+    "0x64850c",
+    "0x648525",
+    "0x64856a",
+    "0x6487f0",
+    "0x648931",
+    "0x64897f",
+    "0x648968",
+    "0x648afc",
+    "0x648b17",
+    "0x648dc9",
+    "0x648ded",
+    "0x648e03",
+    "0x648f75",
+    "0x6fa3d5",
+    "0x6fa513",
+    "0x6fa625",
+    "0x6fa909",
+    "0x6fad24",
+    "0x6fadbf",
+    "0x6fafe2",
+    "0x64851d",
+    "0x648962",
+    "0x64894a"
+  ],
+  "unmatched_known_apis": [
+    "advapi32.dll:RegQueryValueExA",
+    "advapi32.dll:CryptAcquireContextW",
+    "advapi32.dll:CryptGenRandom",
+    "crypt32.dll:CertOpenStore",
+    "crypt32.dll:CertFindCertificateInStore",
+    "crypt32.dll:PFXImportCertStore",
+    "kernel32.dll:GetNativeSystemInfo",
+    "kernel32.dll:VirtualProtect",
+    "kernel32.dll:CreateFileW",
+    "kernel32.dll:ReadFile",
+    "kernel32.dll:WriteFile",
+    "kernel32.dll:GetTempPathW",
+    "kernel32.dll:LoadLibraryA",
+    "kernel32.dll:CreateThread",
+    "kernel32.dll:CreateNamedPipeW",
+    "kernel32.dll:ConnectNamedPipe",
+    "kernel32.dll:CreateProcessW",
+    "ntdll.dll:NtQueryInformationProcess",
+    "user32.dll:MessageBoxW",
+    "user32.dll:FindWindowW",
+    "user32.dll:SendMessageW",
+    "winhttp.dll:WinHttpOpen",
+    "winhttp.dll:WinHttpConnect",
+    "winhttp.dll:WinHttpOpenRequest",
+    "winhttp.dll:WinHttpSendRequest",
+    "winhttp.dll:WinHttpReceiveResponse",
+    "winmm.dll:timeGetTime",
+    "ws2_32.dll:WSAStartup",
+    "ws2_32.dll:socket",
+    "ws2_32.dll:bind",
+    "ws2_32.dll:listen",
+    "ws2_32.dll:accept"
+  ],
+  "novel_apis": [
+    "GetModuleHandle"
+  ]
+}
